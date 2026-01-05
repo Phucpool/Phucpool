@@ -1,3 +1,11 @@
+<h1 align="center">Hi 👋, I'm Hoàng Phúc</h1>
+<h3 align="center">Web Developer | Node.js | PHP | React</h3>
+<p align="center">
+  🎓 IT Student @ FPT College <br>
+  💻 Web Developer <br>
+  🚀 Interested in Backend & System
+</p>
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/phucpool72/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/www.instagram.com/phuc.pool72) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/hoangphuc72/) 
